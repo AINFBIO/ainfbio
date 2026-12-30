@@ -6,7 +6,7 @@ import { ProductName } from "./ProductName";
 
 const navItems = [
   ["Brand", "/#story", "story"], ["QT easycare", "/product", "product"],
-  ["Product Information", "/product#information", "information"], ["How to Use", "/product#usage", "usage"], ["About Us", "/#about", "about"], ["Contact", "/#contact", "contact"],
+  ["Product Information", "/product#information", "information"], ["How to Use", "/product#usage", "usage"], ["Clinical Results", "/clinical-results", "clinical-results"], ["About Us", "/#about", "about"], ["Contact", "/#contact", "contact"],
 ];
 
 export function SiteHeader() {
